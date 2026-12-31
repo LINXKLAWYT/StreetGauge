@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Version>1.1.0</Version>
+    <Authors>Klaw</Authors>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NativeUICompat Condition="'$(NativeUICompat)' == ''">$(MSBuildThisFileDirectory)..\..\NativeUICompat\src\NativeUICompat\NativeUICompat.csproj</NativeUICompat>
+  </PropertyGroup>
+</Project>
