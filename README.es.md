@@ -68,4 +68,4 @@ El código está escrito con una IA (Claude). La idea, las decisiones y las prue
 
 ## Créditos y licencia
 
-MIT: mira `LICENSE`.
+Puedes usarlo gratis, y ver y editar el código para ti. Para subirlo a otro sitio, editado o no, o meterlo en un pack de mods, [pide permiso](https://github.com/LINXKLAWYT/StreetGauge/issues) antes. Mejor comparte el enlace. Mira `LICENSE` (en inglés).

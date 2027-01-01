@@ -1,21 +1,23 @@
-MIT License
+Street Gauge
+Copyright (c) 2026-2027 Klaw
 
-Copyright (c) 2026 Klaw
+You may:
+- Use this mod for free.
+- Read the source code, and edit it for your own use.
+- Share the link to the official page (GitHub).
+- Show it in videos and streams, also monetised ones.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may not, without written permission from Klaw:
+- Upload this mod, or an edited version of it, to any other place.
+- Include it in a mod pack.
+- Sell it, or put it behind a payment.
+- Say that it is yours.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+To ask for permission, open an issue:
+https://github.com/LINXKLAWYT/StreetGauge/issues
+
+NativeUICompat, included with this mod, has its own licence (MIT).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+IMPLIED. THE AUTHOR IS NOT LIABLE FOR ANY CLAIM OR DAMAGE THAT COMES FROM
+USING IT.

@@ -68,4 +68,4 @@ The code was written with an AI (Claude). The idea, the decisions and the tests 
 
 ## Credits and licence
 
-MIT: see `LICENSE`.
+You can use it for free, and read and edit the code for yourself. To upload it to another place, edited or not, or include it in a mod pack, [ask for permission](https://github.com/LINXKLAWYT/StreetGauge/issues) first. Please share the link instead. See `LICENSE`.
